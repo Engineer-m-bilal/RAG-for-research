@@ -1,0 +1,8 @@
+gradio>=4.29.0,<5
+faiss-cpu
+sentence-transformers>=2.5.1
+pymupdf>=1.23.26
+groq>=0.9.0
+tqdm
+numpy
+torch
